@@ -1,0 +1,53 @@
+# Gaspiz
+
+> Gaspiz est l'application anti-gaspillage alimentaire des Antilles-Guyane. Elle permet de réserver des paniers surprise d'invendus du jour, à prix réduit (jusqu'à -60 %), chez des commerçants locaux en Guadeloupe, Martinique et Guyane. L'application est gratuite pour les clients ; le paiement se fait sur place, chez le commerçant.
+
+Chiffres clés : plus de 22 000 utilisateurs, une soixantaine de commerçants partenaires, note de 4,5/5 sur les stores.
+Territoires : Guadeloupe, Martinique et Guyane (disponibles) ; Saint-Martin et Saint-Barthélemy (bientôt).
+Types de commerces : boulangeries, restaurants, traiteurs, primeurs (fruits et légumes), épiceries et supermarchés.
+
+## Comment ça marche
+
+1. Je réserve un panier surprise disponible près de chez moi dans l'application.
+2. Je paie sur place, chez le commerçant : espèces, carte bancaire ou tickets-restaurant.
+3. Je récupère mon panier aux horaires de retrait indiqués (pas de livraison).
+4. Je cumule des points Gaspiz à chaque commande.
+
+Un panier surprise contient des invendus du jour choisis par le commerçant. Son contenu n'est pas connu à l'avance, mais les produits respectent toujours les normes sanitaires (aucune date limite de consommation dépassée).
+
+## Pour les commerçants
+
+Gaspiz ne prend aucune commission sur les ventes : le modèle repose sur un abonnement mensuel. Le commerçant valorise ses invendus, gagne de nouveaux clients et apparaît dans l'application, sur les réseaux sociaux et sur le site Gaspiz.
+
+- [Devenir commerçant partenaire](https://gaspiz.fr/commercants): avantages, étapes d'inscription, témoignages
+- [CGV commerçants](https://gaspiz.fr/cgv-commercants)
+
+## Télécharger l'application
+
+- [Page de téléchargement](https://gaspiz.fr/telecharger): App Store, Google Play et version web
+- [App Store](https://apps.apple.com/fr/app/gaspiz/id6738059463)
+- [Google Play](https://play.google.com/store/apps/details?id=com.mycompany.gaspiz)
+- [Application non disponible sur votre store ?](https://gaspiz.fr/applicationnondisponible)
+
+## Blog et presse
+
+- [Blog Gaspiz](https://gaspiz.fr/blog): actualités, passages médias, coulisses
+- [Vie chère aux Antilles-Guyane : comment l'anti-gaspi aide](https://gaspiz.fr/blog/vie-chere-antilles-guyane)
+- [Interview Radio Transat](https://gaspiz.fr/blog/radio-transat-interview)
+- [France-Antilles Martinique](https://gaspiz.fr/blog/france-antilles-martinique)
+- [France-Antilles Guadeloupe](https://gaspiz.fr/blog/france-antilles-guadeloupe)
+- [Guadeloupe La 1ère](https://gaspiz.fr/blog/i-ja-le-guadeloupe-1ere)
+- [Spot RFM Antilles](https://gaspiz.fr/blog/rfm-antilles-spot-radio)
+
+## Contact
+
+- [Formulaire de contact](https://gaspiz.fr/contact): questions, partenariat commerçant, support
+- Instagram : https://www.instagram.com/gaspiz.fr
+- TikTok : https://www.tiktok.com/@gaspiz.fr
+- YouTube : https://www.youtube.com/channel/UCU40w-O1qCVlNCVsl5Q4lxQ
+
+## Optional
+
+- [Mentions légales](https://gaspiz.fr/mentions-legales)
+- [Conditions générales d'utilisation](https://gaspiz.fr/cgu)
+- [Politique de confidentialité](https://gaspiz.fr/confidentialite)
